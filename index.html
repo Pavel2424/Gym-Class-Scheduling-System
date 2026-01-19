@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gym Class Scheduling System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>🏋️ Gym Class Scheduling System</header>
+
+    <div class="container">
+      <!-- ================= ADMIN ================= -->
+      <div class="section">
+        <h2>Admin – Create Class</h2>
+
+        <input id="className" placeholder="Class Name (e.g. Yoga)" />
+        <input type="date" id="classDate" />
+        <input type="time" id="classTime" />
+        <input type="number" id="capacity" placeholder="Capacity" />
+
+        <button onclick="createClass()">Add Class</button>
+      </div>
+
+      <!-- ================= MEMBER ================= -->
+      <div class="section">
+        <h2>Member – Join Class</h2>
+
+        <input id="memberName" placeholder="Member Name" />
+      </div>
+
+      <!-- ================= SCHEDULE ================= -->
+      <div class="section">
+        <h2>Class Schedule</h2>
+
+        <div class="grid" id="schedule"></div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
